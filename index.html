@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>
+      Calculator App
+    </title>
+
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+
+    <div class="wrap">
+
+      <main class="calc">
+
+    <header><h1>Calculator</h1></header>
+      <!-- Display section-->
+    <section class="display">
+      <div id="subdisplay">0</div>
+      <div id="output">0</div>
+    </section>
+
+    <!-- buttons section-->
+    <section class="keyz">
+      <div id="row1" class="row">
+
+        <button type="button" id="clear" class="alts">C</button>
+        <button type="button" id="showsci" class="alts">Sci</button>
+        <button type="button" id="percent" class="alts">%</button>
+        <button type="button" id="divide" class="op">÷</button>
+        
+      </div>
+
+      <div id="row2" class="row">
+
+        <button type="button" id="seven">7</button>
+        <button type="button" id="eight">8</i></button>
+        <button type="button" id="nine">9</button>
+        <button type="button" id="multiply" class="op">x</button>
+        
+      </div>
+
+      <div id="row3" class="row">
+
+        <button type="button" id="four">4</button>
+        <button type="button" id="five">5</button>
+        <button type="button" id="6">6</button>
+        <button type="button" id="minus" class="op">-</button>
+        
+      </div>
+
+      <div id="row4" class="row">
+
+        <button type="button" id="one">1</button>
+        <button type="button" id="two">2</button>
+        <button type="button" id="three">3</button>
+        <button type="button" class="op" id="add">+</button>
+        
+      </div>
+
+      <div id="row5" class="row">
+
+        <button type="button" id="zero" rowspan="2">0</button>
+        <button type="button" id="dot">.</button>
+        <button type="button" id="equals" class="op">=</button>
+        
+      </div>
+    </section>
+
+    </main>
+
+    <main class="calcsci" hidden>
+
+    <!-- buttons section-->
+
+    <section class="keyzsci">
+      <div id="row1s" class="row">
+
+        <button type="button" class="alts" id="sin">sin</button>
+        <button type="button" class="alts" id="cos">cos</button>
+        <button type="button" class="alts" id="tan">tan</button>
+        
+      </div>
+
+      <div id="row2s" class="row">
+
+        <button type="button" id="ln">Ln</button>
+        <button type="button" id="log">Log</button>
+        <button type="button" id="sqrt">Sqrt</button>
+        
+      </div>
+      
+    </section>
+
+    </main>
+
+    </div>
+
+    <script src="Calc.js"></script>
+  </body>
+</html>
